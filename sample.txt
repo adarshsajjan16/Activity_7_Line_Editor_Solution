@@ -1,0 +1,3 @@
+Welcome to the Simple Line Editor.
+This is a sample text file.
+Try search, replace, and stats.
